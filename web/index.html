@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>A.Siddharth Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:#06151a;color:#fff;overflow-x:hidden}
+body:before{content:'';position:fixed;inset:0;background:radial-gradient(circle at top right,#0ea5a544,transparent 30%),radial-gradient(circle at bottom left,#14b8a644,transparent 30%);z-index:-1}
+header{display:flex;justify-content:space-between;align-items:center;padding:25px 60px;position:sticky;top:0;background:rgba(0,0,0,.4);backdrop-filter:blur(15px);z-index:10}
+.logo{font-size:28px;font-weight:700;color:#2dd4bf}
+nav a{color:#fff;text-decoration:none;margin:0 15px;transition:.3s}
+nav a:hover{color:#2dd4bf}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:100vh;padding:60px}
+.hero-text h1{font-size:72px;line-height:1.1;font-weight:700}
+.hero-text h1 span{color:#2dd4bf}
+.hero-text p{margin:20px 0;color:#cbd5e1;font-size:18px;max-width:500px}
+.btn{display:inline-block;padding:14px 28px;background:linear-gradient(90deg,#14b8a6,#0ea5e9);color:#fff;text-decoration:none;border-radius:40px;font-weight:600;box-shadow:0 10px 30px #14b8a655}
+.hero-img img{width:100%;max-width:480px;border-radius:30px;box-shadow:0 25px 60px rgba(0,0,0,.45)}
+.section{padding:80px 60px}
+.title{font-size:42px;margin-bottom:35px;color:#2dd4bf}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{background:rgba(255,255,255,.05);padding:28px;border-radius:24px;border:1px solid rgba(255,255,255,.06);transition:.35s}
+.card:hover{transform:translateY(-10px);box-shadow:0 20px 35px rgba(0,0,0,.35)}
+.card h3{margin-bottom:12px;color:#fff}
+.card p{color:#cbd5e1;line-height:1.7}
+.skills{display:flex;flex-wrap:wrap;gap:15px}
+.skill{padding:14px 20px;background:rgba(255,255,255,.05);border-radius:14px;border:1px solid rgba(255,255,255,.06)}
+.projects img{width:100%;border-radius:16px;margin-bottom:12px}
+.contact form{display:grid;gap:15px;max-width:600px}
+input,textarea{padding:14px;border:none;border-radius:14px;background:#0f252c;color:#fff}
+button{padding:14px;border:none;border-radius:30px;background:linear-gradient(90deg,#14b8a6,#0ea5e9);color:#fff;font-weight:600;cursor:pointer}
+footer{text-align:center;padding:30px;color:#94a3b8}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding:30px;text-align:center}.hero-text h1{font-size:52px}header{padding:20px}.section{padding:60px 25px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo" style="display:flex;align-items:center;gap:22px;">
+    <img 
+        src="file:///C:/Users/srikkanth/OneDrive/Pictures/KSRCT%20logo.png" 
+        alt="KSRCT Logo"
+        style="width:135px;height:135px;object-fit:contain;box-shadow:0 12px 28px rgba(0,0,0,.45),0 0 18px rgba(45,212,191,.35);"
+    >
+    
+    <span style="font-size:48px;font-weight:700;color:#22d3ee;letter-spacing:3px;">
+        KSRCT
+    </span>
+</div>
+<nav>
+<a href='#home'>Home</a>
+<a href='#about'>About</a>
+<a href='#skills'>Skills</a>
+<a href='#projects'>Projects</a>
+<a href='#contact'>Contact</a>
+</nav>
+</header>
+<section class='hero' id='home'>
+<div class='hero-text'>
+<h1><span>A.Siddharth</span><br>Student Portfolio</h1>
+<p id='welcome'>Welcome to my professional student portfolio webpage.</p>
+<a href='#contact' class='btn' onclick='showAlert()'>Hire Me</a>
+</div>
+</section>
+<section class='section' id='about'>
+<h2 class='title'>Student Profile</h2>
+<div class='cards'><div class='card' style='display:flex;align-items:center;gap:24px;flex-wrap:wrap;'><img src="C:\Users\srikkanth\OneDrive\Pictures\20240213_123635.png" style='width:180px;height:220px;object-fit:cover;border-radius:20px;box-shadow:0 12px 28px rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.12);'><div><h3>A.Siddharth</h3><p>Department: Master of Computer Application</p><p>Year: Final Year</p><p><a href='https://github.com' target='_blank' style='color:#22d3ee;font-weight:600;text-decoration:none;'>Visit My GitHub</a></p></div></div></div>
+</section>
+<section class='section' id='skills'>
+<h2 class='title'>Skills Section</h2>
+<ul class='skills' id='skillList'></ul>
+</section>
+<section class='section projects' id='projects'>
+<h2 class='title'>Project Details Table</h2>
+<div class='card' style='overflow-x:auto;padding:32px;'>
+<table style='width:100%;border-collapse:collapse;text-align:left;'>
+<tr style='background:rgba(45,212,191,.15);'>
+<th style='padding:16px;'>Project Name</th>
+<th style='padding:16px;'>Technology Used</th>
+<th style='padding:16px;'>Status</th>
+</tr>
+<tr>
+<td style='padding:16px;border-top:1px solid rgba(255,255,255,.08);'>Portfolio Website</td>
+<td style='padding:16px;border-top:1px solid rgba(255,255,255,.08);'>HTML, CSS, JavaScript</td>
+<td style='padding:16px;border-top:1px solid rgba(255,255,255,.08);color:#22c55e;'>Completed</td>
+</tr>
+<tr>
+<td style='padding:16px;border-top:1px solid rgba(255,255,255,.08);'>Student Management</td>
+<td style='padding:16px;border-top:1px solid rgba(255,255,255,.08);'>TypeScript, Bootstrap</td>
+<td style='padding:16px;border-top:1px solid rgba(255,255,255,.08);color:#f59e0b;'>Ongoing</td>
+</tr>
+<tr>
+<td style='padding:16px;border-top:1px solid rgba(255,255,255,.08);'>E-Commerce App</td>
+<td style='padding:16px;border-top:1px solid rgba(255,255,255,.08);'>React, Node.js</td>
+<td style='padding:16px;border-top:1px solid rgba(255,255,255,.08);color:#22c55e;'>Completed</td>
+</tr>
+</table>
+</div>
+</section>
+<section class='section contact' id='contact'>
+<h2 class='title'>Contact Form</h2>
+<form id='contactForm'>
+<input type='text' id='name' placeholder='Enter Name'>
+<input type='email' id='email' placeholder='Enter Email'>
+<input type='text' id='phone' placeholder='Enter Phone Number'>
+<textarea rows='5' id='message' placeholder='Your Message'></textarea>
+<button type='submit'>Send Message</button>
+<button type='button' onclick='showAlert()'>Click Me</button>
+<p id='msg'></p>
+</form>
+</section>
+<footer>© 2026 A.Siddharth Portfolio</footer>
+<script>
+const skills=['HTML','CSS','JavaScript','TypeScript'];
+const student={name:'A.Siddharth',dept:'Master of Computer Application'};
+document.getElementById('welcome').innerText='Welcome, '+student.name+'!';
+const ul=document.getElementById('skillList');
+skills.forEach(s=>{let li=document.createElement('li');li.className='skill';li.textContent=s;ul.appendChild(li);});
+function showAlert(){alert('Button clicked successfully!');}
+document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();let n=document.getElementById('name').value.trim();let em=document.getElementById('email').value.trim();let ph=document.getElementById('phone').value.trim();let ep=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;let pp=/^[0-9]{10}$/;if(n===''){alert('Enter valid name');return;}if(!ep.test(em)){alert('Enter valid email');return;}if(!pp.test(ph)){alert('Enter valid phone');return;}document.getElementById('msg').innerText='Form submitted successfully!';});
+var studentTS={id:101,name:'A.Siddharth',completed:5,total:6};
+var skillSet=['HTML','CSS','JS','TS'];
+var rank=['A',1];
+function calculateCompletion(st){return(st.completed/st.total)*100;}
+console.log('Completion % = '+calculateCompletion(studentTS));
+</script></body>
+</html>
